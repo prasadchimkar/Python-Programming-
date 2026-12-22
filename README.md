@@ -2,12 +2,11 @@
 Python Basics, Logic Building and Lab Practicals
 
 
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Python%20Programming&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Learn%20%7C%20Practice%20%7C%20Build&descAlignY=55&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+My+Python+Repository!;Learning+Python+Step+by+Step;Building+Logic+and+Problem+Solving;Practice+Makes+Perfect!" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+My+Python+Repository!;Learning+Python+Step+by+Step;Building+Logic+and+Problem+Solving;Practice+Makes+Perfect!" alt="Typing SVG"/>
 
 <br/>
 
@@ -24,51 +23,65 @@ Python Basics, Logic Building and Lab Practicals
 
 Welcome to my **Python Programming Repository!**
 
-This repository contains my Python learning journey, including basic concepts, logic-building programs, pattern programs, and college practicals.
+This repository represents my Python learning journey. It contains basic Python concepts, logic-building programs, pattern programs, and college lab practicals.
 
-My goal is to improve my programming skills, develop problem-solving abilities, and build a strong foundation in Python.
+My goal is to improve my programming skills, develop problem-solving abilities, and build a strong foundation in Python programming.
+
+---
 
 ## 📚 Repository Contents
 
-### 01. Python Basics
-Learn the fundamental concepts of Python.
+### 🔹 01 - Python Basics
 
-- Hello World
-- Variables
-- Data Types
-- User Input
-- Type Conversion
+Learn the fundamental concepts of Python programming.
 
-### 02. Logic Building
-Practice programming logic and problem-solving.
+| No. | Program |
+|---|---|
+| 01 | Hello World |
+| 02 | Variables |
+| 03 | Data Types |
+| 04 | User Input |
+| 05 | Type Conversion |
 
-- Even or Odd
-- Largest of Three Numbers
-- Positive, Negative or Zero
-- Factorial
-- Fibonacci Series
-- String Palindrome
+### 🔹 02 - Logic Building
 
-### 03. Python Patterns
-Learn loops and nested loops through pattern programs.
+Improve logical thinking and problem-solving skills.
 
-- Square Pattern
-- Right Triangle Pattern
-- More Pattern Programs
+| No. | Program |
+|---|---|
+| 01 | Even or Odd |
+| 02 | Largest of Three |
+| 03 | Positive, Negative or Zero |
+| 04 | Factorial |
+| 05 | Fibonacci Series |
+| 06 | String Palindrome |
 
-### 04. Python Lab Practicals
-College practical programs organized in numbered sequence.
+### 🔹 03 - Python Patterns
 
-- Practical 01 - Basic Salary
-- Practical 02 - List Operations
-- Practical 03 - Student Grade
-- Practical 04 - String Equality
-- Practical 05 - String Operations
-- Practical 06 - Calculator
-- Practical 07 - Leap Year
-- Practical 08 - Reverse Digits
-- Practical 09 - Sum of List
-- Practical 10 - Search Element in List
+Practice loops and nested loops using pattern programs.
+
+| No. | Program |
+|---|---|
+| 01 | Square Pattern |
+| 02 | Right Triangle Pattern |
+| 03 | More Patterns |
+
+### 🔹 04 - Python Lab Practicals
+
+College practical programs arranged in numbered sequence.
+
+| No. | Practical |
+|---|---|
+| 01 | Basic Salary |
+| 02 | List Operations |
+| 03 | Student Grade |
+| 04 | String Equality |
+| 05 | String Operations |
+| 06 | Calculator |
+| 07 | Leap Year |
+| 08 | Reverse Digits |
+| 09 | Sum of List |
+| 10 | Search Element in List |
 
 ---
 
@@ -77,7 +90,7 @@ College practical programs organized in numbered sequence.
 ```text
 Python-Programming/
 │
-├── 01-Python-Basics/
+├── 01-Basic/
 │   ├── 01-Hello-World.py
 │   ├── 02-Variables.py
 │   ├── 03-Data-Types.py
@@ -92,7 +105,7 @@ Python-Programming/
 │   ├── 05-Fibonacci-Series.py
 │   └── 06-String-Palindrome.py
 │
-├── 03-Python-Patterns/
+├── 03-Patterns/
 │   ├── 01-Square-Pattern.py
 │   ├── 02-Right-Triangle-Pattern.py
 │   └── 03-More-Patterns.py
@@ -116,13 +129,15 @@ Python-Programming/
 
 ## 🛠️ Technologies Used
 
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,vscode,github" />
-</p>
+<div align="center">
 
-- Python 3
-- VS Code
-- Git & GitHub
+<img src="https://skillicons.dev/icons?i=python,vscode,github" />
+
+</div>
+
+- **Python 3** – Programming Language
+- **VS Code** – Code Editor
+- **Git & GitHub** – Version Control and Code Hosting
 
 ---
 
@@ -132,6 +147,7 @@ Python-Programming/
 - Improve logical thinking.
 - Practice coding regularly.
 - Solve programming problems.
+- Learn loops, conditions and functions.
 - Build a strong programming foundation.
 
 ---
@@ -154,18 +170,36 @@ Python-Programming/
 
 ## 💡 My Learning Philosophy
 
-> "Consistency is the key to mastering programming. Every line of code makes me better than yesterday."
+<div align="center">
 
-I believe in learning by doing, practicing regularly, and improving step by step.
+### "Consistency is the key to mastering programming."
+
+Every line of code makes me better than yesterday.
+
+**Learn → Practice → Improve → Repeat**
+
+</div>
+
+---
+
+## 🌱 What's Next?
+
+- Explore Python functions.
+- Learn object-oriented programming.
+- Practice more coding problems.
+- Work on Python mini projects.
+- Improve problem-solving skills.
 
 ---
 
 <div align="center">
 
-### ⭐ Thank You for Visiting!
+## ⭐ Thank You for Visiting!
+
+If you find this repository helpful, don't forget to give it a star!
 
 **Keep Learning | Keep Coding | Keep Growing**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
 
 </div>
