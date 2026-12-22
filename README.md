@@ -170,21 +170,6 @@ Every line of code makes me better than yesterday.
 
 ---
 
-## 👨‍💻 About Me
-
-**Prasad Chimkar**
-
-🎓 B.Tech Computer Engineering Student
-
-💻 Interested in Software Development
-
-🐍 Learning Python Programming
-
-🚀 Exploring Java Full Stack Development and DSA
-
-📈 Improving my coding and problem-solving skills every day.
-
----
 
 ## 🌐 Connect With Me
 
