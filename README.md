@@ -5,193 +5,167 @@ Python Basics, Logic Building and Lab Practicals
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=35&pause=1000&color=3776AB&center=true&vCenter=true&width=850&lines=My+Python+Learning+Journey;Welcome+to+My+Repository;Learn+Python+%7C+Build+Logic+%7C+Code;Keep+Learning+Keep+Growing!" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Python%20Programming&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Learn%20%7C%20Practice%20%7C%20Build&descAlignY=55&descSize=18" width="100%"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+My+Python+Repository!;Learning+Python+Step+by+Step;Building+Logic+and+Problem+Solving;Practice+Makes+Perfect!" alt="Typing SVG" />
 
 <br/>
 
-<img src="https://skillicons.dev/icons?i=python" width="100"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/LANGUAGE-PYTHON_3-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-PROGRAMMING-E76F32?style=for-the-badge"/>
-&nbsp;
-<img src="https://img.shields.io/badge/STATUS-LEARNING-39C900?style=for-the-badge"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/GITHUB-PRASADCHIMKAR-181717?style=for-the-badge&logo=github&logoColor=white"/>
-
-<br/><br/>
-
-<a href="https://github.com/prasadchimkar/Python-Programming-">
-<img src="https://img.shields.io/github/stars/prasadchimkar/Python-Programming-?style=for-the-badge&color=yellow"/>
-</a>
-<img src="https://img.shields.io/github/forks/prasadchimkar/Python-Programming-?style=for-the-badge&color=blue"/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Learning-success?style=for-the-badge)
+![Level](https://img.shields.io/badge/Level-Beginner-orange?style=for-the-badge)
+![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)
 
 </div>
 
 ---
 
-## 👨‍💻 About This Repository
+## 👋 About This Repository
 
-Welcome to my **Python Programming Repository!** 🐍
+Welcome to my **Python Programming Repository!**
 
-This repository represents my Python programming learning journey. Here, I practice Python fundamentals, solve logical problems, create different patterns, and complete college lab practicals.
+This repository contains my Python learning journey, including basic concepts, logic-building programs, pattern programs, and college practicals.
 
-My main goal is to improve my programming knowledge, logical thinking, and problem-solving abilities through consistent coding practice.
+My goal is to improve my programming skills, develop problem-solving abilities, and build a strong foundation in Python.
 
-## 📂 Repository Structure
+## 📚 Repository Contents
+
+### 01. Python Basics
+Learn the fundamental concepts of Python.
+
+- Hello World
+- Variables
+- Data Types
+- User Input
+- Type Conversion
+
+### 02. Logic Building
+Practice programming logic and problem-solving.
+
+- Even or Odd
+- Largest of Three Numbers
+- Positive, Negative or Zero
+- Factorial
+- Fibonacci Series
+- String Palindrome
+
+### 03. Python Patterns
+Learn loops and nested loops through pattern programs.
+
+- Square Pattern
+- Right Triangle Pattern
+- More Pattern Programs
+
+### 04. Python Lab Practicals
+College practical programs organized in numbered sequence.
+
+- Practical 01 - Basic Salary
+- Practical 02 - List Operations
+- Practical 03 - Student Grade
+- Practical 04 - String Equality
+- Practical 05 - String Operations
+- Practical 06 - Calculator
+- Practical 07 - Leap Year
+- Practical 08 - Reverse Digits
+- Practical 09 - Sum of List
+- Practical 10 - Search Element in List
+
+---
+
+## 📂 Folder Structure
 
 ```text
-Python-Programming-/
+Python-Programming/
 │
-├── 01-Basics/
-│   └── Python Fundamentals
+├── 01-Python-Basics/
+│   ├── 01-Hello-World.py
+│   ├── 02-Variables.py
+│   ├── 03-Data-Types.py
+│   ├── 04-User-Input.py
+│   └── 05-Type-Conversion.py
 │
 ├── 02-Logic-Building/
-│   └── Logical Problems
+│   ├── 01-Even-Odd.py
+│   ├── 02-Largest-of-Three.py
+│   ├── 03-Positive-Negative-Zero.py
+│   ├── 04-Factorial.py
+│   ├── 05-Fibonacci-Series.py
+│   └── 06-String-Palindrome.py
 │
-├── 03-Patterns/
-│   └── Pattern Programs
+├── 03-Python-Patterns/
+│   ├── 01-Square-Pattern.py
+│   ├── 02-Right-Triangle-Pattern.py
+│   └── 03-More-Patterns.py
 │
 ├── 04-Python-Lab-Practicals/
-│   └── College Lab Practicals
+│   ├── Practical-01-Basic-Salary.py
+│   ├── Practical-02-list-operations.py
+│   ├── Practical-03-student-grade.py
+│   ├── Practical-04-string-equality.py
+│   ├── Practical-05-string-operations.py
+│   ├── Practical-06-calculator.py
+│   ├── Practical-07-leap-year.py
+│   ├── Practical-08-reverse-digits.py
+│   ├── Practical-09-sum-of-list.py
+│   └── Practical-10-search-element-in-list.py
 │
 └── README.md
 ```
 
-## 📚 What You'll Find Here
+---
 
-| Folder | Topics |
-|:---|:---|
-| 📁 01-Basics | Variables, Data Types, Operators, Conditions, Loops |
-| 📁 02-Logic-Building | Number Programs, Logical Questions, Problem Solving |
-| 📁 03-Patterns | Star Patterns, Number Patterns, Pyramid Patterns |
-| 📁 04-Python-Lab-Practicals | College Practical Programs |
+## 🛠️ Technologies Used
 
-## 🛠️ Technologies & Tools
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,vscode,git,github" />
-
-</div>
+<p align="left">
+<img src="https://skillicons.dev/icons?i=python,vscode,github" />
+</p>
 
 - Python 3
-- Visual Studio Code
-- Git
-- GitHub
+- VS Code
+- Git & GitHub
 
-## 🚀 How to Run This Project
+---
 
-### 1. Install Python
+## 🎯 Learning Goals
 
-Download Python from the official website:
-
-https://www.python.org/downloads/
-
-Check Python installation:
-
-```bash
-python --version
-```
-
-### 2. Clone This Repository
-
-```bash
-git clone https://github.com/prasadchimkar/Python-Programming-.git
-```
-
-### 3. Open the Project Folder
-
-```bash
-cd Python-Programming-
-```
-
-### 4. Navigate to Any Folder
-
-Example:
-
-```bash
-cd 01-Basics
-```
-
-### 5. Run Python Program
-
-```bash
-python filename.py
-```
-
-Replace `filename.py` with your actual Python file name.
-
-**For Mac/Linux users:**
-
-```bash
-python3 filename.py
-```
-
-## 💡 Example Python Program
-
-```python
-# My First Python Program
-
-print("Hello, World!")
-print("Welcome to My Python Journey!")
-print("Keep Learning Keep Growing!")
-```
-
-**Output:**
-
-```text
-Hello, World!
-Welcome to My Python Journey!
-Keep Learning Keep Growing!
-```
-
-## 🎯 My Learning Goals
-
-- Master Python fundamentals.
+- Understand Python fundamentals.
 - Improve logical thinking.
-- Practice coding every day.
+- Practice coding regularly.
 - Solve programming problems.
-- Strengthen problem-solving skills.
-- Prepare for Data Structures and Algorithms.
-- Become a skilled software developer.
+- Build a strong programming foundation.
 
+---
 
-
-## 🐍 Coding Activity
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="https://media.giphy.com/media/coxQHKASG60HrHtvkt/giphy.gif" width="300"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=prasadchimkar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
 
-### Code • Practice • Improve • Repeat
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prasadchimkar&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/><br/>
+
+<img src="https://streak-stats.demolab.com?user=prasadchimkar&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
+## 💡 My Learning Philosophy
+
+> "Consistency is the key to mastering programming. Every line of code makes me better than yesterday."
+
+I believe in learning by doing, practicing regularly, and improving step by step.
+
+---
+
 <div align="center">
 
-## 🌟 Thanks for Visiting!
+### ⭐ Thank You for Visiting!
 
-**If you find this repository helpful, don't forget to give it a ⭐ Star!**
+**Keep Learning | Keep Coding | Keep Growing**
 
-<br/>
-
-<img src="https://komarev.com/ghpvc/?username=prasadchimkar&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
-
-<br/><br/>
-
-### Made with ❤️ by Prasad Chimkar
-
-<a href="https://github.com/prasadchimkar">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-black?style=for-the-badge&logo=github"/>
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%"/>
 
 </div>
