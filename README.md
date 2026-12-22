@@ -4,16 +4,18 @@ Python Basics, Logic Building and Lab Practicals
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=Python%20Programming&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Learn%20%7C%20Practice%20%7C%20Build&descAlignY=55&descSize=18" width="100%"/>
+# 🐍 PYTHON PROGRAMMING
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Welcome+to+My+Python+Repository!;Learning+Python+Step+by+Step;Building+Logic+and+Problem+Solving;Practice+Makes+Perfect!" alt="Typing SVG"/>
+### 🚀 Learn • Practice • Build • Improve
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=600&lines=Welcome+to+My+Python+Repository!;Learning+Python+Step+by+Step;Building+Logic+%26+Problem+Solving;Consistency+is+the+Key+to+Success!" alt="Typing SVG" />
 
 <br/>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Learning-success?style=for-the-badge)
-![Level](https://img.shields.io/badge/Level-Beginner-orange?style=for-the-badge)
-![GitHub](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)
+<img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Status-Learning-orange?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Platform-GitHub-black?style=for-the-badge&logo=github" />
 
 </div>
 
@@ -23,107 +25,73 @@ Python Basics, Logic Building and Lab Practicals
 
 Welcome to my **Python Programming Repository!**
 
-This repository represents my Python learning journey. It contains basic Python concepts, logic-building programs, pattern programs, and college lab practicals.
+This repository represents my programming journey and continuous learning in Python.
 
-My goal is to improve my programming skills, develop problem-solving abilities, and build a strong foundation in Python programming.
+Here, I upload Python programs, practice problems, logic-building exercises, pattern programs, and college lab practicals.
+
+My main objective is to strengthen my programming fundamentals, improve logical thinking, and develop problem-solving skills.
+
+**I believe in learning by doing and improving through practice.**
 
 ---
 
 ## 📚 Repository Contents
 
-### 🔹 01 - Python Basics
+### 🔹 01. Python Basics
 
 Learn the fundamental concepts of Python programming.
 
-| No. | Program |
-|---|---|
-| 01 | Hello World |
-| 02 | Variables |
-| 03 | Data Types |
-| 04 | User Input |
-| 05 | Type Conversion |
+Topics include:
+- Hello World
+- Variables
+- Data Types
+- User Input
+- Type Conversion
 
-### 🔹 02 - Logic Building
+📂 [Explore Python Basics](./01-Basics/)
 
-Improve logical thinking and problem-solving skills.
+### 🔹 02. Logic Building
 
-| No. | Program |
-|---|---|
-| 01 | Even or Odd |
-| 02 | Largest of Three |
-| 03 | Positive, Negative or Zero |
-| 04 | Factorial |
-| 05 | Fibonacci Series |
-| 06 | String Palindrome |
+Develop logical thinking and problem-solving abilities.
 
-### 🔹 03 - Python Patterns
+Programs include:
+- Even or Odd
+- Largest of Three Numbers
+- Positive, Negative or Zero
+- Factorial
+- Fibonacci Series
+- String Palindrome
 
-Practice loops and nested loops using pattern programs.
+📂 [Explore Logic Building](./02-Logic-Building/)
 
-| No. | Program |
-|---|---|
-| 01 | Square Pattern |
-| 02 | Right Triangle Pattern |
-| 03 | More Patterns |
+### 🔹 03. Pattern Programs
 
-### 🔹 04 - Python Lab Practicals
+Practice loops and nested loops through different patterns.
 
-College practical programs arranged in numbered sequence.
+Programs include:
+- Square Pattern
+- Right Triangle Pattern
+- More Pattern Programs
 
-| No. | Practical |
-|---|---|
-| 01 | Basic Salary |
-| 02 | List Operations |
-| 03 | Student Grade |
-| 04 | String Equality |
-| 05 | String Operations |
-| 06 | Calculator |
-| 07 | Leap Year |
-| 08 | Reverse Digits |
-| 09 | Sum of List |
-| 10 | Search Element in List |
+📂 [Explore Pattern Programs](./03-Patterns/)
 
----
+### 🔹 04. Python Lab Practicals
 
-## 📂 Folder Structure
+College practical programs organized in numbered sequence.
 
-```text
-Python-Programming/
-│
-├── 01-Basic/
-│   ├── 01-Hello-World.py
-│   ├── 02-Variables.py
-│   ├── 03-Data-Types.py
-│   ├── 04-User-Input.py
-│   └── 05-Type-Conversion.py
-│
-├── 02-Logic-Building/
-│   ├── 01-Even-Odd.py
-│   ├── 02-Largest-of-Three.py
-│   ├── 03-Positive-Negative-Zero.py
-│   ├── 04-Factorial.py
-│   ├── 05-Fibonacci-Series.py
-│   └── 06-String-Palindrome.py
-│
-├── 03-Patterns/
-│   ├── 01-Square-Pattern.py
-│   ├── 02-Right-Triangle-Pattern.py
-│   └── 03-More-Patterns.py
-│
-├── 04-Python-Lab-Practicals/
-│   ├── Practical-01-Basic-Salary.py
-│   ├── Practical-02-list-operations.py
-│   ├── Practical-03-student-grade.py
-│   ├── Practical-04-string-equality.py
-│   ├── Practical-05-string-operations.py
-│   ├── Practical-06-calculator.py
-│   ├── Practical-07-leap-year.py
-│   ├── Practical-08-reverse-digits.py
-│   ├── Practical-09-sum-of-list.py
-│   └── Practical-10-search-element-in-list.py
-│
-└── README.md
-```
+Practicals include:
+- Basic Salary
+- List Operations
+- Student Grade
+- String Equality
+- String Operations
+- Calculator
+- Leap Year
+- Reverse Digits
+- Sum of List
+- Search Element in List
+
+📂 [Explore Python Lab Practicals](./04-Python-Lab-Practicals/)
 
 ---
 
@@ -131,13 +99,38 @@ Python-Programming/
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,vscode,github" />
+<img src="https://skillicons.dev/icons?i=python,vscode,git,github" />
 
 </div>
 
-- **Python 3** – Programming Language
-- **VS Code** – Code Editor
-- **Git & GitHub** – Version Control and Code Hosting
+| Technology | Purpose |
+|---|---|
+| Python 3 | Programming Language |
+| VS Code | Code Editor |
+| Git | Version Control |
+| GitHub | Code Hosting |
+
+---
+
+## ▶️ How to Run This Project
+
+**Step 1:** Clone this repository.
+
+```bash
+git clone https://github.com/prasadchimkar/Python-Programming-.git
+```
+
+**Step 2:** Open the project folder.
+
+```bash
+cd Python-Programming-
+```
+
+**Step 3:** Run any Python file.
+
+```bash
+python filename.py
+```
 
 ---
 
@@ -145,13 +138,21 @@ Python-Programming/
 
 - Understand Python fundamentals.
 - Improve logical thinking.
+- Develop problem-solving skills.
 - Practice coding regularly.
-- Solve programming problems.
-- Learn loops, conditions and functions.
-- Build a strong programming foundation.
+- Learn functions and OOP concepts.
+- Build real-world Python projects.
 
 ---
 
+## 🚀 What's Next?
+
+- [ ] Complete Python fundamentals.
+- [ ] Practice advanced programming problems.
+- [ ] Learn Functions and OOP.
+- [ ] Explore file handling.
+- [ ] Learn Python libraries.
+- [ ] Build Python mini projects.
 
 ---
 
@@ -161,32 +162,48 @@ Python-Programming/
 
 ### "Consistency is the key to mastering programming."
 
-Every line of code makes me better than yesterday.
+**LEARN → PRACTICE → IMPROVE → REPEAT**
 
-**Learn → Practice → Improve → Repeat**
+Every line of code makes me better than yesterday.
 
 </div>
 
 ---
 
-## 🌱 What's Next?
+## 👨‍💻 About Me
 
-- Explore Python functions.
-- Learn object-oriented programming.
-- Practice more coding problems.
-- Work on Python mini projects.
-- Improve problem-solving skills.
+**Prasad Chimkar**
+
+🎓 B.Tech Computer Engineering Student
+
+💻 Interested in Software Development
+
+🐍 Learning Python Programming
+
+🚀 Exploring Java Full Stack Development and DSA
+
+📈 Improving my coding and problem-solving skills every day.
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/prasadchimkar">
+<img src="https://img.shields.io/badge/GitHub-Profile-black?style=for-the-badge&logo=github" />
+</a>
+
+</div>
 
 ---
 
 <div align="center">
 
-## ⭐ Thank You for Visiting!
+### ⭐ Thanks for Visiting My Repository!
 
-If you find this repository helpful, don't forget to give it a star!
+If you find this repository useful, consider giving it a ⭐.
 
-**Keep Learning | Keep Coding | Keep Growing**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=120&section=footer" width="100%"/>
+**Keep Learning | Keep Coding | Keep Growing 🚀**
 
 </div>
