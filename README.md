@@ -9,18 +9,13 @@ Python Basics, Logic Building and Lab Practicals
 
 ### Learn • Practice • Build • Improve
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=650&lines=Welcome+to+Python+Programming!;Learn+Python+Step+by+Step;Build+Strong+Programming+Logic;Practice+Every+Day!" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=3776AB&center=true&vCenter=true&width=650&lines=Welcome+to+Python+Programming!;Learning+Python+Step+by+Step;Building+Programming+Logic;Practice+Makes+Perfect!" />
 
 <br/>
 
 <img src="https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/Level-Beginner-green?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Status-Learning-orange?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Repository-Active-success?style=for-the-badge&logo=github" />
-
-<br/><br/>
-
-**A Journey of Learning Python Programming and Building Problem-Solving Skills.**
+<img src="https://img.shields.io/badge/Repository-Learning-orange?style=for-the-badge" />
 
 </div>
 
@@ -28,120 +23,50 @@ Python Basics, Logic Building and Lab Practicals
 
 ## 📌 About This Repository
 
-This repository contains Python programming concepts, practice programs, logic-building exercises, pattern programs, and college lab practicals.
+This repository contains my Python programming practice, including basic concepts, logic-building programs, pattern programs, and college lab practicals.
 
-It is organized topic-wise to make learning easier and to maintain a structured collection of Python programs.
+All programs are organized into different folders to make learning, practicing, and understanding Python easier.
 
-**Main Objectives:**
-- Strengthen Python programming fundamentals.
-- Improve logical thinking and problem-solving.
-- Practice coding through real examples.
-- Maintain a collection of programs for future reference.
+**The main purpose of this repository is to strengthen programming fundamentals and improve problem-solving skills through regular coding practice.**
 
 ---
 
-## 📂 Repository Structure
+## 📂 Folder Structure
 
 ```text
 Python-Programming/
 │
-├── 01-Basics/
-│   ├── 01_Hello_World.py
-│   ├── 02_Variables.py
-│   ├── 03_Data_Types.py
-│   ├── 04_User_Input.py
-│   ├── 05_Type_Conversion.py
-│   ├── 06_Operators.py
-│   ├── 07_Comments.py
-│   └── 08_Output_Formatting.py
+├── 01-Basic/
+│   ├── 01-Hello-World.py
+│   ├── 02-Variables.py
+│   ├── 03-Data-Types.py
+│   ├── 04-User-Input.py
+│   └── 05-Type-Conversion.py
 │
 ├── 02-Logic-Building/
-│   ├── 01_Even_Odd.py
-│   ├── 02_Positive_Negative_Zero.py
-│   ├── 03_Largest_Of_Three.py
-│   ├── 04_Leap_Year.py
-│   ├── 05_Factorial.py
-│   ├── 06_Fibonacci_Series.py
-│   ├── 07_Prime_Number.py
-│   ├── 08_Palindrome_Number.py
-│   ├── 09_Reverse_Number.py
-│   ├── 10_Sum_Of_Digits.py
-│   ├── 11_Armstrong_Number.py
-│   └── 12_Perfect_Number.py
+│   ├── 01-Even-Odd.py
+│   ├── 02-Largest-of-Three.py
+│   ├── 03-Positive-Negative-Zero.py
+│   ├── 04-Factorial.py
+│   ├── 05-Fibonacci-Series.py
+│   └── 06-String-Palindrome.py
 │
 ├── 03-Patterns/
-│   ├── 01_Square_Pattern.py
-│   ├── 02_Right_Triangle.py
-│   ├── 03_Inverted_Triangle.py
-│   ├── 04_Pyramid_Pattern.py
-│   ├── 05_Inverted_Pyramid.py
-│   ├── 06_Diamond_Pattern.py
-│   ├── 07_Number_Pattern.py
-│   └── 08_Alphabet_Pattern.py
+│   ├── 01-Square-Pattern.py
+│   ├── 02-Right-Triangle-Pattern.py
+│   └── 03-More-Patterns.py
 │
 ├── 04-Python-Lab-Practicals/
-│   ├── 01_Basic_Salary.py
-│   ├── 02_List_Operations.py
-│   ├── 03_Student_Grade.py
-│   ├── 04_String_Equality.py
-│   ├── 05_String_Operations.py
-│   ├── 06_Calculator.py
-│   ├── 07_Leap_Year.py
-│   ├── 08_Reverse_Digits.py
-│   ├── 09_Sum_Of_List.py
-│   └── 10_Search_Element.py
-│
-├── 05-Loops/
-│   ├── 01_For_Loop.py
-│   ├── 02_While_Loop.py
-│   ├── 03_Break_Statement.py
-│   ├── 04_Continue_Statement.py
-│   └── 05_Nested_Loops.py
-│
-├── 06-Functions/
-│   ├── 01_Function_Basics.py
-│   ├── 02_Function_Arguments.py
-│   ├── 03_Return_Statement.py
-│   ├── 04_Lambda_Functions.py
-│   └── 05_Recursion.py
-│
-├── 07-Data-Structures/
-│   ├── 01_Lists.py
-│   ├── 02_Tuples.py
-│   ├── 03_Sets.py
-│   ├── 04_Dictionaries.py
-│   └── 05_List_Comprehension.py
-│
-├── 08-Strings/
-│   ├── 01_String_Basics.py
-│   ├── 02_String_Methods.py
-│   ├── 03_String_Slicing.py
-│   ├── 04_String_Palindrome.py
-│   └── 05_Anagram.py
-│
-├── 09-OOP-Concepts/
-│   ├── 01_Classes_And_Objects.py
-│   ├── 02_Constructors.py
-│   ├── 03_Inheritance.py
-│   ├── 04_Polymorphism.py
-│   ├── 05_Encapsulation.py
-│   └── 06_Abstraction.py
-│
-├── 10-File-Handling/
-│   ├── 01_Read_File.py
-│   ├── 02_Write_File.py
-│   └── 03_Append_File.py
-│
-├── 11-Exception-Handling/
-│   ├── 01_Try_Except.py
-│   ├── 02_Multiple_Exceptions.py
-│   └── 03_Finally_Block.py
-│
-├── 12-Mini-Projects/
-│   ├── Calculator/
-│   ├── Number_Guessing_Game/
-│   ├── Student_Management_System/
-│   └── To_Do_List/
+│   ├── Practical-01-Basic-Salary.py
+│   ├── Practical-02-list-operations.py
+│   ├── Practical-03-student-grade.py
+│   ├── Practical-04-string-equality.py
+│   ├── Practical-05-string-operations.py
+│   ├── Practical-06-calculator.py
+│   ├── Practical-07-leap-year.py
+│   ├── Practical-08-reverse-digits.py
+│   ├── Practical-09-sum-of-list.py
+│   └── Practical-10-search-element-in-list.py
 │
 └── README.md
 ```
@@ -150,37 +75,59 @@ Python-Programming/
 
 ## 📚 Topics Covered
 
-| No. | Topic | Description |
-|:---:|---|---|
-| 01 | Python Basics | Fundamental concepts |
-| 02 | Logic Building | Problem-solving programs |
-| 03 | Patterns | Star, number and alphabet patterns |
-| 04 | Lab Practicals | College practical programs |
-| 05 | Loops | For, While and Nested Loops |
-| 06 | Functions | Functions and Recursion |
-| 07 | Data Structures | Lists, Tuples, Sets, Dictionaries |
-| 08 | Strings | String operations and methods |
-| 09 | OOP Concepts | Classes, Objects and Inheritance |
-| 10 | File Handling | Reading and Writing files |
-| 11 | Exception Handling | Error handling techniques |
-| 12 | Mini Projects | Practical Python applications |
+### 🔹 01. Python Basics
+
+- Introduction to Python
+- Variables
+- Data Types
+- User Input
+- Type Conversion
+
+### 🔹 02. Logic Building
+
+- Even or Odd Number
+- Largest of Three Numbers
+- Positive, Negative or Zero
+- Factorial of a Number
+- Fibonacci Series
+- String Palindrome
+
+### 🔹 03. Pattern Programs
+
+- Square Pattern
+- Right Triangle Pattern
+- Other Pattern Programs
+
+### 🔹 04. Python Lab Practicals
+
+- Basic Salary Calculation
+- List Operations
+- Student Grade Calculation
+- String Equality
+- String Operations
+- Calculator
+- Leap Year Checking
+- Reverse Digits
+- Sum of List Elements
+- Search Element in List
 
 ---
 
-## 💻 Code Examples
+## 💻 Code Example
 
-### 1. Hello World
+### Hello World
 
 ```python
 print("Hello, World!")
 ```
 
 **Output:**
+
 ```text
 Hello, World!
 ```
 
-### 2. Even or Odd
+### Even or Odd
 
 ```python
 num = int(input("Enter a number: "))
@@ -192,6 +139,7 @@ else:
 ```
 
 **Output:**
+
 ```text
 Enter a number: 10
 Even Number
@@ -212,25 +160,25 @@ Even Number
 | Python 3 | Programming Language |
 | VS Code | Code Editor |
 | Git | Version Control |
-| GitHub | Code Hosting |
+| GitHub | Code Repository |
 
 ---
 
 ## ⚙️ How to Run
 
-**Step 1: Clone the repository**
+**Step 1: Clone the Repository**
 
 ```bash
 git clone https://github.com/prasadchimkar/Python-Programming-.git
 ```
 
-**Step 2: Open the repository**
+**Step 2: Open the Project Folder**
 
 ```bash
 cd Python-Programming-
 ```
 
-**Step 3: Run any Python program**
+**Step 3: Run a Python File**
 
 ```bash
 python filename.py
@@ -240,27 +188,11 @@ python filename.py
 
 ## 🎯 Learning Goals
 
-- Build strong Python fundamentals.
+- Strengthen Python programming fundamentals.
 - Improve logical thinking.
-- Solve programming problems.
-- Understand Object-Oriented Programming.
-- Practice Data Structures.
-- Develop real-world Python projects.
-
----
-
-## 📈 Learning Progress
-
-| Topic | Status |
-|---|---|
-| Python Basics | 📚 Learning |
-| Logic Building | 📚 Practicing |
-| Pattern Programs | 📚 Practicing |
-| Lab Practicals | 📚 Practicing |
-| Loops & Functions | 🔜 Upcoming |
-| Data Structures | 🔜 Upcoming |
-| OOP Concepts | 🔜 Upcoming |
-| Mini Projects | 🔜 Upcoming |
+- Develop problem-solving skills.
+- Practice coding regularly.
+- Understand programming concepts through practical examples.
 
 ---
 
@@ -272,19 +204,15 @@ python filename.py
 
 ---
 
-## 💡 Coding Philosophy
+## 💡 My Coding Philosophy
 
 <div align="center">
 
-### "Success in Programming Comes from Consistent Practice."
+### "Every Expert Was Once a Beginner."
 
-<br/>
+**LEARN → PRACTICE → IMPROVE → REPEAT**
 
-**LEARN → PRACTICE → DEBUG → IMPROVE**
-
-<br/>
-
-Every line of code is a step towards becoming a better programmer.
+Every line of code is a step towards improvement.
 
 </div>
 
@@ -292,11 +220,9 @@ Every line of code is a step towards becoming a better programmer.
 
 <div align="center">
 
-## ⭐ Thank You for Visiting!
+## ⭐ Thanks for Visiting!
 
 If you find this repository helpful, don't forget to give it a ⭐
-
-<br/>
 
 <img src="https://img.shields.io/badge/Keep-Learning-blue?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Keep-Coding-green?style=for-the-badge" />
